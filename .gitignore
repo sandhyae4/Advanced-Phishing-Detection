@@ -2,10 +2,18 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
-.env
 instance/*.db
 data/*.db
 *.db
 models/*.joblib
 .pytest_cache/
 
+# Documents & Presentations
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.pdf
+
+config.bat
+node_modules

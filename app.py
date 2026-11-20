@@ -6,6 +6,8 @@ from services.model_service import ensure_model
 from services.report import build_pdf
 
 
+import utils.transport
+import utils.session
 def create_app():
     app = Flask(__name__)
     app.config.update(SECRET_KEY=SECRET_KEY, MAX_CONTENT_LENGTH=16 * 1024)
